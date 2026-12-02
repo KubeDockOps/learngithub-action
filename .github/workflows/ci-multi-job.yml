@@ -41,7 +41,7 @@ jobs:
         run: npm test
 
   package:
-    needs: [buid, test]
+    needs: [build, test]
     runs-on: ubuntu-latest
 
     steps:
